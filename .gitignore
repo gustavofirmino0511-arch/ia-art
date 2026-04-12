@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+output/
+*.mp4
+*.mp3
+/tmp/

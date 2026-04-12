@@ -1,0 +1,23 @@
+# ─── Interface Web ──────────────────────────────────────────
+gradio>=4.0.0
+
+# ─── Múltiplas IAs ──────────────────────────────────────────
+groq>=0.9.0                    # Groq (Llama 3.3 70B) - pesquisa + rascunho
+google-genai>=1.0.0            # Gemini 1.5 Flash - refinamento
+
+# ─── Text-to-Speech ─────────────────────────────────────────
+edge-tts>=6.1.0                # Microsoft Edge TTS - 100% gratuito
+
+# ─── Pesquisa Web ───────────────────────────────────────────
+duckduckgo-search>=6.0.0       # Busca de tendências sem API key
+
+# ─── Footage ────────────────────────────────────────────────
+requests>=2.31.0               # HTTP para Pexels API
+
+# ─── Edição de Vídeo ────────────────────────────────────────
+moviepy>=2.0.0                 # Edição de vídeo (API 2.x)
+Pillow>=10.0.0                 # Overlays de texto
+numpy>=1.24.0                  # Arrays de frames
+
+# ─── Utilitários ────────────────────────────────────────────
+python-dotenv>=1.0.0

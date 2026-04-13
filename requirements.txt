@@ -1,0 +1,9 @@
+gradio>=4.0
+groq
+google-genai
+edge-tts
+duckduckgo-search
+requests
+Pillow
+numpy
+python-dotenv
